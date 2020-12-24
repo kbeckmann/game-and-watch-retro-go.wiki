@@ -3,7 +3,7 @@
 NOTE: This page is WIP, as branch with these changes hasn't merged to `main` yet.
 And in general, it requires soldering skills, changes in Makefiles and in general not so easy.
 
-Multi rom support now is developing in [gui](https://github.com/kbeckmann/game-and-watch-retro-go/tree/gui) branch.
+Multi rom support now is developed in [gui](https://github.com/kbeckmann/game-and-watch-retro-go/tree/gui) branch.
 By default there is 1 megabyte flash installed in Game & Watch. Some space is used for game save, so total size of roms will be < 1Mb.
 
 If you will try to add roms more that possibly could fit to Flash, you will get this error in the end of build process:
@@ -20,8 +20,8 @@ Where XXXXXXXX - size of roms that didn't fit.
 It's recommended to use `MX25U12835FM2I-10G` - 16 megabytes flash from Macronix. It will work even with stock FW without any changes.
 
 1. So, first of all, you need to order `MX25U12835FM2I-10G` flash ic, desolder old one and solder a new one.
-2. After that, for test you can restore original FW from [backup](https://github.com/ghidraninja/game-and-watch-backup) with `./5_restore.sh`. NOTE that programing time is increased accordingly to size (takes > 1 min).
-3. Add more roms to `roms/nes` folder and test that you will get `EXTFLASH overflowed` error with `make -f Makefile.gb -j flash_all`
+2. After that, for test you can restore original FW from [backup](https://github.com/ghidraninja/game-and-watch-backup) with `./5_restore.sh`.
+3. Add more roms to `roms/nes` or `roms/gb` folder and test that you will get `EXTFLASH overflowed` error with `make -f Makefile.gb -j flash_all`
 4. Add these changes to `Makefile.common` either manually or with `git apply file.diff`
 ```file.diff
 diff --git a/Makefile.common b/Makefile.common
