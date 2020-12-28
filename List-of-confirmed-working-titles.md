@@ -16,3 +16,4 @@ Rating:
 | ROM name      | SHA256     | Rating  | Comment |
 | ------------- | ------     |  ------ |  ------ |
 | Super_Tilt_Bro_(E).nes  | 3ab2658  | Good    | No issues |
+| Tetris (Europe).nes     | acab10f  | Perfect | No issues |
