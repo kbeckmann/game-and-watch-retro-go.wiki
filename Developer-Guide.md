@@ -39,4 +39,12 @@ watchdog consideration
 
 Visual studio code to debug under Linux an emulator
 
-Debug on target
+## Debug on target
+
+First make sure to build and program your device with `make flash`.
+
+Then in one terminal, run `make openocd` to start openocd and connect to the target.
+
+In another, run `make gdb` to start gdb and attach to the target through openocd.
+
+To print the stdout log buffer, execute `printf "%s", logbuf` inside gdb.
